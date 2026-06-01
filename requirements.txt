@@ -1,0 +1,48 @@
+# Core CV & Tracking
+ultralytics==8.2.0
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+Pillow==10.3.0
+
+# ByteTrack (installed from source or via pip)
+# pip install git+https://github.com/ifzhang/ByteTrack.git
+# Fallback: lapx for assignment
+lapx==0.5.5
+
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+pydantic==2.7.1
+python-multipart==0.0.9
+
+# Event Streaming
+redis==5.0.4
+
+# Database
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+
+# Analytics
+pandas==2.2.2
+scipy==1.13.0
+scikit-learn==1.4.2
+
+# Dashboard
+streamlit==1.35.0
+plotly==5.22.0
+altair==5.3.0
+
+# Utilities
+python-dotenv==1.0.1
+structlog==24.1.0
+httpx==0.27.0
+pyyaml==6.0.1
+typer==0.12.3
+rich==13.7.1
+
+# Testing
+pytest==8.2.1
+pytest-asyncio==0.23.7
+pytest-cov==5.0.0
+httpx==0.27.0
